@@ -1,4 +1,5 @@
 # UG-Prior: Uncertainty-Guided Priors with Online Refinement for Zero-Shot Low-Light Enhancement [ICLR'27]
+### Authors: [Yifan Li](https://lyf1212.github.io/), [Zeting Luo](https://logic-al-al.github.io/), [Wenhan Yang](https://flyywh.github.io/), and [Jiaying Liu](http://39.96.165.147/people/liujiaying.html).
 
 ## 👓 Our Key Features includes:
 - Zero-shot Low-light Enhancement with **improved informativeness-robustness trade-off** prior.
