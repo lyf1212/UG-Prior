@@ -105,6 +105,17 @@ We evaluate 115 LOL pairs, 50 LSRW pairs and 500 MIT-Adobe FiveK pairs with the 
 
 We save predictions at the reference resolution as lossless RGB PNGs. PyIQA computes PSNR on RGB, SSIM on the Y channel of YIQ without downsampling or border cropping, and LPIPS with AlexNet v0.1. We report the arithmetic mean of each metric over all pairs in each dataset.
 
+#### ⚙️ Revised Quantitative Comparison
+
+We have updated Table 1 due to a bug of SSIM-RGB and SSIM-YIQ. Some SSIM-RGB-based reproduced methods in QuadPrior++ are directly copied to UG-Prior which uses SSIM-YIQ to evaluate recently new methods, because `pyiqa.create_metric('ssim')` means SSIM-YIQ.
+But SSIM-RGB is more reasonable and adopted by QuadPrior++. Main conclusion is not changed, our method still achieves the best generalization across multiple benchmarks. So sorry for this mistake.😭
+<img width="1754" height="1382" alt="image" src="https://github.com/user-attachments/assets/ad0b39eb-99b9-4cf4-9a2a-a70848ad8847" />
+
+
+#### ⚠️ Caution: Pixel misalignment on LSRW testset!
+During visualization, we found a large misalignment in LSRW testset. As this benchmark contains only 50 images, such issue may largely affect the real performance. We will clean up an aligned subset, and update metric results in Table 1.
+<img width="2644" height="1000" alt="image" src="https://github.com/user-attachments/assets/fac1ef07-ab26-4b69-915e-c31af1be070d" />
+
 
 ## Acknowledgments
 
