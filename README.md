@@ -103,7 +103,8 @@ To continue an interrupted run with unchanged inputs and model files, repeat the
 
 We evaluate 115 LOL pairs, 50 LSRW pairs and 500 MIT-Adobe FiveK pairs with the default sampling settings below. LOL and LSRW inputs retain their original brightness. *For FiveK, we multiply each input's 8-bit sRGB values by 0.25 and round to the nearest integer before resizing.*
 
-We save predictions at the reference resolution as lossless RGB PNGs. PyIQA computes PSNR on RGB, SSIM on the Y channel of YIQ without downsampling or border cropping, and LPIPS with AlexNet v0.1. We report the arithmetic mean of each metric over all pairs in each dataset.
+We save predictions at the reference resolution as lossless RGB PNGs. 
+We use PyIQA to compute PSNR on RGB, SSIM-RGB and SSIM-YIQ (on the Y channel of YIQ color space), and LPIPS with AlexNet v0.1. We report the arithmetic mean of each metric over all pairs in each dataset. We use SSIM-RGB for main comparison and SSIM-YIQ for ablation and distillation.
 
 #### ⚙️ Revised Quantitative Comparison
 
