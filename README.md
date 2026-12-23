@@ -110,7 +110,7 @@ We use PyIQA to compute PSNR on RGB, SSIM-RGB and SSIM-YIQ (on the Y channel of 
 
 We have updated Table 1 due to a bug of SSIM-RGB and SSIM-YIQ. Some SSIM-RGB-based reproduced methods in QuadPrior++ are directly copied to UG-Prior which uses SSIM-YIQ to evaluate recently new methods, because `pyiqa.create_metric('ssim')` means SSIM-YIQ.
 But SSIM-RGB is more reasonable and adopted by QuadPrior++. Main conclusion is not changed, our method still achieves the best generalization across multiple benchmarks. So sorry for this mistake.😭
-<img width="1754" height="1382" alt="image" src="https://github.com/user-attachments/assets/ad0b39eb-99b9-4cf4-9a2a-a70848ad8847" />
+<img width="1836" height="1438" alt="image" src="https://github.com/user-attachments/assets/4a3a741f-44ff-464c-92d0-271b404939ec" />
 
 
 #### ⚠️ Caution: Pixel misalignment on LSRW testset!
